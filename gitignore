@@ -1,0 +1,14 @@
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Credentials — never commit real WiFi passwords or API keys
+# Make sure ssid/password/apiKey are placeholder strings before pushing
