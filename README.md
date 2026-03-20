@@ -191,7 +191,17 @@ SmartMiningSafety/
 │   └── (photos, ThingSpeak screenshots — add yours here)
 └── README.md
 ```
+## Output & Results
 
+Live ThingSpeak dashboard screenshots and hardware output images are available here:
+
+[View Project Output (Google Drive)](https://drive.google.com/drive/folders/1_HKHZfujhIYiiWZ_4N24l-scz4oI36Z3)
+
+Includes:
+- ThingSpeak Field 1 — Temperature chart (live data)
+- ThingSpeak Field 2 — Humidity chart (live data)
+- ThingSpeak Field 3 — Gas level chart (live data)
+- Hardware setup photo
 ---
 
 ## Skills Demonstrated
